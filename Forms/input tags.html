@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Tags</title>
+</head>
+<body>
+    <h2>Form tags</h2>
+    <form><!-- ever form should start with form tag it is mandatory-->
+        <h2>Input Tags we has no.of input tags lets discuss</h2><!--label tag is used to give label or tell user what to enter-->
+        <label>Text as input:</label><input type="text" required placeholder="eg this is name field"><br><br>
+        <label>password as input:</label><input type="password" required placeholder="enter your strong password"><br><br>
+        <label>Email as input:</label><input type="email" required placeholder="eg abc@gmail.com"><br><br>
+        <label>Telephone number as input:</label><input type="tel" required placeholder="eg 8888888888"><br><br><!-- tel also can take alphabets and numbers also so for particularly for number we use number-->
+        <label>Number as input:</label><input type="number" required placeholder="only number take no alphabets " min="18" max="100"><br><br>
+        <!-- here we can define min value and max value -->
+        <label>Checkbox as input:</label><input type="checkbox" required ><br><br>
+        <label>radio as input:</label><input type="radio" required name="gender" > <label>radio as input:</label><input type="radio" required name="gender" >  here if we same name to radio button then only we can select only one if we don't give name then we can select no.of radio buttons<br><br>
+        <label>submit with name </label><input type="submit" value="submit form"><!-- value is used to give name to button submit is used to submit the form--><br><br>
+        <label>default name</label>
+        <input type="submit"><!-- default it is submit name so to change we use value and change the name--><br><br><label>reset as type</label>
+        <input type="reset" value="reset is used to reset all fields data what we enter"> <!-- this is used to reset all data we enter-->
+        <br><br><label> button as type</label>
+        <input type="button" value="this is a button to perform so action not like submit "><br><br>
+        <label>file as input</label>
+        <input type="file" ><br><br><!-- used to upload file --><br><br><label> here we are using accept to accept some special file types only </label>
+        <input type="file" accept=".jpg,.png,.html">
+        <input type="hidden"><!-- not visible but submitted when form is submitted--><br><br>
+        <label>date as input</label>
+        <input type="date" value="DoB" required><br><br>
+        <label>time as input</label>
+        <label>color as input</label>
+        <input type="time" value="time " required><br><br>
+        <label>this is used to take color as input:</label><input type="color"> <br><br>
+        <label>range as input</label>
+        <label>Range as input:</label><input type="range" ><br><br>
+        <label>url as input</label>
+        <input type="url" placeholder="https:example.com"><br><br>
+        <label>Search as input</label>
+        <input type="search" placeholder="search here"> some browser has clear button also
+
+
+        
+
+
+    </form>
+</body>
+</html>
